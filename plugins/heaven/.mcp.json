@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "heaven": {
+      "type": "http",
+      "url": "https://heaven.dev/mcp?purchases=0"
+    }
+  }
+}

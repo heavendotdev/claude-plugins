@@ -1,0 +1,13 @@
+{
+  "name": "heaven",
+  "description": "Heaven (heaven.dev): persistent Linux Computers with root access, for Claude.",
+  "owner": { "name": "Heaven", "email": "support@heaven.dev", "url": "https://heaven.dev" },
+  "plugins": [
+    {
+      "name": "heaven",
+      "source": "./plugins/heaven",
+      "description": "Persistent Linux Computers with root access, managed from Claude through Heaven's hosted MCP server.",
+      "category": "development"
+    }
+  ]
+}
