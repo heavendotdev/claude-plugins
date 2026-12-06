@@ -5,7 +5,6 @@
   "description": "Persistent Linux Computers with root access, managed from Claude through Heaven's hosted MCP server.",
   "author": { "name": "Heaven", "email": "support@heaven.dev", "url": "https://heaven.dev" },
   "homepage": "https://heaven.dev",
-  "icon": "./assets/icon.png",
   "repository": "https://github.com/heavendotdev/claude-plugins",
   "license": "MIT",
   "keywords": ["linux", "virtual machine", "vm", "server", "cloud", "ssh", "devops", "hosting", "sandbox", "computer"],
