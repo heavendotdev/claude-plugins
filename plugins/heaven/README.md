@@ -21,6 +21,11 @@ In Claude Code:
 Use `/mcp` to sign in through the browser and choose a project.
 The plugin connects to `https://heaven.dev/mcp?purchases=0`.
 
+Choose your project in the browser. Leave **Allow changes** unchecked for
+read-only access, including files and command output. To run commands or
+create a sandbox, reconnect and enable changes as a member or owner. This
+also permits deletion. Existing installations need a new sign-in.
+
 ## Try
 
 - Which sandboxes in my project are running?
