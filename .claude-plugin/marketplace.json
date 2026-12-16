@@ -1,12 +1,12 @@
 {
   "name": "heaven",
-  "description": "Heaven (heaven.dev): persistent Linux Computers with root access, for Claude.",
+  "description": "Heaven Linux sandboxes for coding agents.",
   "owner": { "name": "Heaven", "email": "support@heaven.dev", "url": "https://heaven.dev" },
   "plugins": [
     {
       "name": "heaven",
       "source": "./plugins/heaven",
-      "description": "Persistent Linux Computers with root access, managed from Claude through Heaven's hosted MCP server.",
+      "description": "Run code and tests in isolated Linux sandboxes for coding agents. Reconnect to jobs and resume saved work.",
       "category": "development"
     }
   ]
