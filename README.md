@@ -1,11 +1,7 @@
 # Heaven's Claude plugins
 
-The plugin marketplace of Heaven (heaven.dev), which gives you persistent
-Linux virtual machines, called Computers, with root access.
-
-| Plugin | What it does |
-| --- | --- |
-| [heaven](plugins/heaven) | Create and manage Heaven Computers from Claude: run commands, move files, publish websites, share Computers and take snapshots, through Heaven's hosted MCP server. |
+Run tests, edit files and reconnect to jobs in isolated Linux sandboxes
+with the [Heaven plugin](plugins/heaven) for Claude Code.
 
 ## Install
 
