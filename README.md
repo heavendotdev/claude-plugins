@@ -1,7 +1,7 @@
 # Heaven's Claude plugins
 
 Run tests, edit files and reconnect to jobs in isolated Linux sandboxes
-with the [Heaven plugin](plugins/heaven) for Claude Code.
+with the [Heaven Sandboxes plugin](plugins/heaven) for Claude Code.
 
 ## Install
 

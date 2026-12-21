@@ -1,4 +1,4 @@
-# Heaven
+# Heaven Sandboxes
 
 [Heaven](https://heaven.dev) gives each coding agent an isolated Linux VM.
 Run a test suite, disconnect and come back for the result. Save files in
@@ -19,12 +19,13 @@ In Claude Code:
 ```
 
 Use `/mcp` to sign in through the browser and choose a project.
-The plugin connects to `https://heaven.dev/mcp?purchases=0`.
+The plugin connects to `https://heaven.dev/mcp`.
 
 Choose your project in the browser. Leave **Allow changes** unchecked for
 read-only access, including files and command output. To run commands or
 create a sandbox, reconnect and enable changes as a member or owner. This
-also permits deletion. Existing installations need a new sign-in.
+also permits deletion. If Claude asks you to reconnect after updating, use `/mcp`
+and choose the same project.
 
 ## Try
 

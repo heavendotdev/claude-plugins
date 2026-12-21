@@ -6,7 +6,7 @@
     {
       "name": "heaven",
       "source": "./plugins/heaven",
-      "description": "Run code and tests in isolated Linux sandboxes for coding agents. Reconnect to jobs and resume saved work.",
+      "description": "Fast, cheap, and reliable sandboxes with root access managed by Claude through Heaven's MCP",
       "category": "development"
     }
   ]
