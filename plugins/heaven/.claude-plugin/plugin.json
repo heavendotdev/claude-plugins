@@ -1,7 +1,7 @@
 {
   "name": "heaven",
   "displayName": "Heaven Sandboxes",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Fast, cheap, and reliable sandboxes with root access managed by Claude through Heaven's MCP",
   "author": { "name": "Heaven", "email": "support@heaven.dev", "url": "https://heaven.dev" },
   "homepage": "https://heaven.dev",
